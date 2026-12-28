@@ -1,0 +1,17 @@
+{
+  "name": "Ojelvia Style House — Price Calculator",
+  "short_name": "Ojelvia Pricing",
+  "description": "Mobile-first bespoke and ready-to-wear pricing calculator for Ojelvia Style House.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0A0A0A",
+  "theme_color": "#0A0A0A",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
